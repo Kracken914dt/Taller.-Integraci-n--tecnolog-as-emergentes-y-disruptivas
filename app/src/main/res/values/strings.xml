@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">HolaAndroid</string>
+    <string name="header_title">Hola, Android</string>
+    <string name="evidence_info">GA8-220501096-AA2-EV01 - Registro en Memoria</string>
+    
+    <string name="label_name">Nombre completo</string>
+    <string name="hint_name">Ej. Juan Pérez</string>
+    <string name="label_email">Correo electrónico</string>
+    <string name="hint_email">Ej. juan.perez@example.com</string>
+    <string name="btn_add">Agregar Usuario</string>
+    
+    <string name="hint_search">Buscar por nombre o correo...</string>
+    <string name="empty_users_text">No hay usuarios registrados aún.</string>
+
+    <string name="error_name_empty">El nombre no puede estar vacío</string>
+    <string name="error_email_empty">El correo no puede estar vacío</string>
+    <string name="error_email_invalid">Formato de correo electrónico inválido</string>
+    <string name="toast_user_added">Usuario registrado con éxito</string>
+</resources>
