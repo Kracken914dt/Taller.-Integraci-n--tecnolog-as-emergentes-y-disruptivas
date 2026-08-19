@@ -66,6 +66,9 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/label_name"
+                app:boxBackgroundColor="@color/white"
+                app:boxStrokeColor="@color/primary_blue"
+                app:hintTextColor="@color/primary_blue"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
 
                 <com.google.android.material.textfield.TextInputEditText
@@ -73,6 +76,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="textPersonName"
+                    android:textColor="@color/black"
+                    android:textColorHint="#757575"
                     android:maxLines="1" />
 
             </com.google.android.material.textfield.TextInputLayout>
@@ -84,6 +89,9 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
                 android:hint="@string/label_email"
+                app:boxBackgroundColor="@color/white"
+                app:boxStrokeColor="@color/primary_blue"
+                app:hintTextColor="@color/primary_blue"
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
 
                 <com.google.android.material.textfield.TextInputEditText
@@ -91,6 +99,8 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:inputType="textEmailAddress"
+                    android:textColor="@color/black"
+                    android:textColorHint="#757575"
                     android:maxLines="1" />
 
             </com.google.android.material.textfield.TextInputLayout>
@@ -102,6 +112,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:text="@string/btn_add"
+                android:textColor="@color/white"
                 android:textAllCaps="false"
                 android:backgroundTint="@color/primary_blue"
                 android:textSize="15sp" />
@@ -118,6 +129,10 @@
         android:layout_marginBottom="8dp"
         android:hint="@string/hint_search"
         app:startIconDrawable="@android:drawable/ic_menu_search"
+        app:startIconTint="@color/primary_blue"
+        app:boxBackgroundColor="@color/white"
+        app:boxStrokeColor="@color/primary_blue"
+        app:hintTextColor="@color/primary_blue"
         style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox">
 
         <com.google.android.material.textfield.TextInputEditText
@@ -125,6 +140,8 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:inputType="text"
+            android:textColor="@color/black"
+            android:textColorHint="#757575"
             android:maxLines="1" />
 
     </com.google.android.material.textfield.TextInputLayout>
@@ -147,7 +164,7 @@
             android:layout_height="wrap_content"
             android:layout_gravity="center"
             android:text="@string/empty_users_text"
-            android:textColor="#9E9E9E"
+            android:textColor="#5F6368"
             android:textSize="15sp"
             android:visibility="gone" />
 
