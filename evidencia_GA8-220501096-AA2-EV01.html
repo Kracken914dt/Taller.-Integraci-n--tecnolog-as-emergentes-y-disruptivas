@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evidencia GA8-220501096-AA2-EV01 - Aplicación Android Nativa</title>
+    <style>
+        :root {
+            --primary: #1A73E8;
+            --primary-dark: #0D47A1;
+            --secondary: #3700B3;
+            --bg-body: #F8F9FA;
+            --card-bg: #FFFFFF;
+            --text-main: #202124;
+            --text-muted: #5F6368;
+            --border-color: #E0E0E0;
+            --success: #2E7D32;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-body);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            padding: 32px;
+            border-radius: 16px;
+            margin-bottom: 24px;
+            box-shadow: 0 4px 12px rgba(26, 115, 232, 0.2);
+        }
+
+        header h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 15px;
+            opacity: 0.9;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            margin-top: 12px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid var(--border-color);
+            box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        }
+
+        .card h2 {
+            font-size: 20px;
+            color: var(--primary);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 14px;
+        }
+
+        th {
+            background-color: #F1F3F4;
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        code, pre {
+            font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+            background-color: #F1F3F4;
+            padding: 3px 8px;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        pre {
+            padding: 16px;
+            overflow-x: auto;
+            display: block;
+            line-height: 1.45;
+        }
+
+        .alert-box {
+            background-color: #E8F0FE;
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+            font-size: 14px;
+            color: #174EA6;
+        }
+
+        .status-tag {
+            color: var(--success);
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 32px;
+            padding: 16px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>Evidencia GA8-220501096-AA2-EV01</h1>
+        <p>Taller. Integración, tecnologías emergentes y disruptivas — Aplicación Android Nativa</p>
+        <div class="badge">Proyecto: HolaAndroid | Lenguaje: Java</div>
+    </header>
+
+    <div class="card">
+        <h2>📌 Resumen Ejecutivo de la Aplicación</h2>
+        <p>Se ha desarrollado una aplicación Android nativa en lenguaje <strong>Java</strong> denominada <strong>HolaAndroid</strong>. La aplicación cumple con todos los requisitos prácticos solicitados por la evidencia SENA, demostrando el ciclo completo de desarrollo móvil nativo:</p>
+        <ul style="margin-left: 20px; margin-top: 10px;">
+            <li>Creación y estructura estándar de un proyecto Android Studio.</li>
+            <li>Diseño de interfaz limpia e intuitiva mediante XML y Material Components.</li>
+            <li>Registro de usuarios con validaciones de campos obligatorios y formato de correo electrónico.</li>
+            <li>Lista dinámica con <code>RecyclerView</code> y filtro de búsqueda en tiempo real.</li>
+            <li>Compilación y generación exitosa del paquete ejecutable <code>app-debug.apk</code>.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>🛠️ Ficha Técnica y Tecnologías</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Componente</th>
+                    <th>Tecnología / Versión</th>
+                    <th>Detalle</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Lenguaje</strong></td>
+                    <td>Java 17 (LTS)</td>
+                    <td>Desarrollo nativo en Java</td>
+                </tr>
+                <tr>
+                    <td><strong>SDK Android</strong></td>
+                    <td>API 34 (Android 14)</td>
+                    <td><code>compileSdk 34</code>, <code>targetSdk 34</code>, <code>minSdk 24</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Build System</strong></td>
+                    <td>Gradle 8.2 / AGP 8.2.2</td>
+                    <td>Compilación automatizada</td>
+                </tr>
+                <tr>
+                    <td><strong>Componentes UI</strong></td>
+                    <td>Material Components 1.11.0</td>
+                    <td><code>TextInputLayout</code>, <code>MaterialCardView</code>, <code>RecyclerView</code></td>
+                </tr>
+                <tr>
+                    <td><strong>Estado de Build</strong></td>
+                    <td><span class="status-tag">BUILD SUCCESSFUL</span></td>
+                    <td>APK compilado sin errores</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>🏛️ Arquitectura y Almacenamiento</h2>
+        <p>La aplicación utiliza el patrón de arquitectura nativa <strong>MVC / Single Activity</strong>:</p>
+        <ul style="margin-left: 20px; margin-top: 8px;">
+            <li><code>MainActivity.java</code>: Control de la vista, validaciones e interacción.</li>
+            <li><code>User.java</code>: Modelo de datos para registros de nombre y correo.</li>
+            <li><code>UserAdapter.java</code>: Adaptador responsivo para <code>RecyclerView</code> con soporte para filtro de búsqueda.</li>
+        </ul>
+
+        <div class="alert-box">
+            <strong>Justificación Técnica de Persistencia:</strong><br>
+            La aplicación implementa un almacenamiento temporal en memoria con fines demostrativos. Los registros ingresados permanecen disponibles mientras la aplicación se encuentra en ejecución y no son persistidos en una base de datos. Esta decisión permite mantener el alcance de la aplicación limitado al objetivo de demostrar los fundamentos del desarrollo de aplicaciones Android.
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📁 Estructura del Proyecto</h2>
+        <pre>
+HolaAndroid/
+├── app/
+│   ├── build/outputs/apk/debug/app-debug.apk  <-- Ejecutable generado
+│   ├── src/main/java/com/example/holaandroid/
+│   │   ├── MainActivity.java
+│   │   ├── User.java
+│   │   └── UserAdapter.java
+│   ├── src/main/res/
+│   │   ├── layout/ (activity_main.xml, item_user.xml)
+│   │   └── values/ (strings.xml, colors.xml, themes.xml)
+│   └── AndroidManifest.xml
+├── build.gradle
+├── settings.gradle
+└── README.md
+        </pre>
+    </div>
+
+    <div class="card">
+        <h2>📦 Ubicación del APK y Ejecución</h2>
+        <p>El paquete de instalación ejecutable ha sido generado en la ruta:</p>
+        <p style="margin: 10px 0;"><code>app/build/outputs/apk/debug/app-debug.apk</code></p>
+        <p><strong>Comando de compilación utilizado:</strong></p>
+        <pre>.\gradlew.bat assembleDebug</pre>
+    </div>
+
+    <footer>
+        Evidencia SENA GA8-220501096-AA2-EV01 — HolaAndroid App &copy; 2026
+    </footer>
+
+</div>
+
+</body>
+</html>
